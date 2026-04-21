@@ -1,0 +1,24 @@
+# 編譯產物
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+ai
+main
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.pdb
+
+# 系統檔
+.DS_Store
+Thumbs.db
